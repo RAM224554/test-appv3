@@ -1,0 +1,5 @@
+{
+  "name": " ระบบโหวตประธานรุ่น",
+  "description": "A comprehensive voting application for selecting class presidents, featuring student ID verification and department-based filtering.",
+  "requestFramePermissions": []
+}
